@@ -20,6 +20,16 @@
                 "title": "Breach-Tolerant Kubernetes Intrusion Detection System Using Trusted External Resource Telemetry",
                 "authors": ["Deepansh Pandey", "Gaurav Verma", "Eshwar Chandra", "Yogita Karke", "Jyotsna Bapat"],
                 "venue": "12th IEEE International Conference on Network Softwarization (NetSoft 2026)"
+            },
+            {
+                "title": "DYNAMO-ZTN: Dynamic Network Automation using Multi-objective Optimization for Zero-Touch Networks",
+                "authors": ["TL. Reddy", "M. Arismita", "V. Ananya", "Sharvari. R", "K. Tamizhelakkiya", "J. Bapat, D. Das"],
+                "venue": "IEEE Networking Letters, 2026"
+            },
+            {
+                "title": "Transferable Deep Reinforcement Learning Framework for Efficient Critical Flow Routing",
+                "authors": ["Uma Maheswari Natarajan", "Raghuram Bharadwaj Diddigi", "Jyotsna Bapat "],
+                "venue": "ACM CoNEXT 2026"
             }
         ],
         "journal":[

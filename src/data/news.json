@@ -1,0 +1,43 @@
+
+[
+  {
+    "date": "2026-11-01",
+    "displayDate": "November 2026",
+    "title": "NCRL at BTS 2026: Advancing Intelligent Manufacturing through AI and Edge Computing",
+    "description": "The Networking and Communication Research Lab (NCRL) at IIIT-Bangalore showcased its research and development work on Smart Factory Management System Solutions at Bengaluru Tech Summit 2026.",
+    "link": "/news/ncrl-bts-2026",
+    "external": false
+  },
+  {
+    "date": "2026-11-20",
+    "displayDate": "November 2026",
+    "title": "Prof. Jyotsna Bapat Delivers Keynote on Securing AI-Driven Autonomous Networks at InCoWoCo 2026",
+    "description": "Prof. Jyotsna Bapat delivers keynote on securing AI-driven autonomous networks at InCoWoCo 2026, organized by IEEE Women in Engineering (WiE) Pune Section",
+    "link": "/news/incowoco-keynote",
+    "external": false
+  },
+  {
+    "date": "2026-03-01",
+    "displayDate": "March 2026",
+    "title": "A Chapter Published in Implications of Generative AI on IoT Security: A Dual Perspective",
+    "description": "A book chapter discussing novel approaches for secure communication in IoT ecosystems has been published in an international edited volume.",
+    "link": "https://link.springer.com/chapter/10.1007/978-3-032-05507-1_3",
+    "external": true
+  },
+  {
+    "date": "2026-02-01",
+    "displayDate": "February 2026",
+    "title": "Patent Granted for Estimation and Optimization of Throughput in O-RAN Slicing Environments",
+    "description": "The lab has been granted a patent for an innovative system and method to estimate and optimize throughput in O-RAN slicing environments, enhancing network performance and efficiency.",
+    "link": "https://iprsearch.ipindia.gov.in/PublicSearch/PublicationSearch/ApplicationStatus",
+    "external": true
+  },
+  {
+    "date": "2025-07-30",
+    "displayDate": "July 2025",
+    "title": "Toshiba Team Visit: ZTN Demonstration and Research Discussion at IIIT-Bangalore",
+    "description": "As part of Dr. Jyotsna Bapat’s research team at IIIT-Bangalore, a recent demonstration session was held on July 30th, 2025, for representatives from Toshiba Corporation.",
+    "link": "/news/toshiba-visit",
+    "external": false
+  }
+]

@@ -53,9 +53,21 @@
   max-width: 850px;
 }
 
+.news-content ol,
+.news-content ul {
+  font-size: 20px;
+  line-height: 1.95;
+  color: #374151;
+  margin-bottom: 30px;
+  max-width: 850px;
+}
+
+.news-content ol li {
+  margin-bottom: 18px;
+}
+
 /* Responsive */
 @media (max-width: 768px) {
-
   .news-content {
     padding: 30px 20px 80px;
   }
@@ -64,7 +76,9 @@
     font-size: 36px;
   }
 
-  .news-content p {
+  .news-content p,
+  .news-content ol,
+  .news-content ul {
     font-size: 18px;
     line-height: 1.8;
   }

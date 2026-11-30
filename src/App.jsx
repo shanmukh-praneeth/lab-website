@@ -5,6 +5,8 @@ import Home from "./pages/Home";
 import Faculty from "./pages/Faculty";
 import Navbar from "./components/Navbar";
 import ToshibaVisit from "./pages/ToshibaVisit";
+import NCRL_BTS_2026 from "./pages/NCRL_BTS_2026";
+import InCoWoCo_Keynote from "./pages/InCoWoCo_Keynote";
 import Publications from "./pages/Publications";
 import YearPublications from "./pages/YearPublications";
 import Patents from "./pages/Patents";
@@ -29,6 +31,8 @@ function App() {
           <Routes>
             <Route path="/" element={<Home />} />
             <Route path="/news/toshiba-visit" element={<ToshibaVisit />} />
+            <Route path="/news/ncrl-bts-2026" element={<NCRL_BTS_2026 />} />
+            <Route path="/news/incowoco-keynote" element={<InCoWoCo_Keynote />} />
             <Route path="/people/faculty" element={<Faculty />} />
             <Route path="/people/research-scholars" element={<ResearchScholars />} />
             <Route path="/people/project-staff" element={<Staff />} />
